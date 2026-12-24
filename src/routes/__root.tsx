@@ -1,32 +1,20 @@
-import { Outlet, createRootRouteWithContext } from '@tanstack/react-router'
-import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
-import { TanStackDevtools } from '@tanstack/react-devtools'
+import { createRootRoute, Outlet } from "@tanstack/react-router";
+import { lazy, Suspense } from "react";
 
-import TanStackQueryDevtools from '../integrations/tanstack-query/devtools'
+// Only loaded in development, so the devtools stay out of the public build
+const Devtools = import.meta.env.DEV
+	? lazy(() => import("../components/Devtools"))
+	: null;
 
-import type { QueryClient } from '@tanstack/react-query'
-
-interface MyRouterContext {
-  queryClient: QueryClient
-}
-
-export const Route = createRootRouteWithContext<MyRouterContext>()({
-  component: () => (
-    <>
-      {/* <Header /> */}
-      <Outlet />
-      <TanStackDevtools
-        config={{
-          position: 'bottom-right',
-        }}
-        plugins={[
-          {
-            name: 'Tanstack Router',
-            render: <TanStackRouterDevtoolsPanel />,
-          },
-          TanStackQueryDevtools,
-        ]}
-      />
-    </>
-  ),
-})
+export const Route = createRootRoute({
+	component: () => (
+		<>
+			<Outlet />
+			{Devtools && (
+				<Suspense fallback={null}>
+					<Devtools />
+				</Suspense>
+			)}
+		</>
+	),
+});

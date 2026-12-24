@@ -1,368 +1,86 @@
-{
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [139.6917, 35.6895]
-      },
-      "properties": {
-        "name": "Tokyo",
-        "country": "Japan"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [135.5023, 34.6937]
-      },
-      "properties": {
-        "name": "Osaka",
-        "country": "Japan"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [115.2126, -8.6705]
-      },
-      "properties": {
-        "name": "Bali",
-        "country": "Indonesia"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [101.6869, 3.1390]
-      },
-      "properties": {
-        "name": "Kuala Lumpur",
-        "country": "Malaysia"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [100.4846, 5.2632]
-      },
-      "properties": {
-        "name": "Penang",
-        "country": "Malaysia"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [120.9842, 14.5995]
-      },
-      "properties": {
-        "name": "Manila",
-        "country": "Philippines"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [126.9780, 37.5665]
-      },
-      "properties": {
-        "name": "Seoul",
-        "country": "South Korea"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [105.8342, 21.0278]
-      },
-      "properties": {
-        "name": "Hanoi",
-        "country": "Vietnam"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [100.5018, 13.7563]
-      },
-      "properties": {
-        "name": "Bangkok",
-        "country": "Thailand"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [13.4050, 52.5200]
-      },
-      "properties": {
-        "name": "Berlin",
-        "country": "Germany"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [121.5654, 25.0330]
-      },
-      "properties": {
-        "name": "Taipei",
-        "country": "Taiwan"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-118.2437, 34.0522]
-      },
-      "properties": {
-        "name": "Los Angeles",
-        "country": "USA"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [124.6319, 8.4543]
-      },
-      "properties": {
-        "name": "Cagayan de Oro",
-        "country": "Philippines"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [123.8854, 10.3157]
-      },
-      "properties": {
-        "name": "Cebu",
-        "country": "Philippines"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [124.7144, 9.1678]
-      },
-      "properties": {
-        "name": "Camiguin",
-        "country": "Philippines"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [124.2373, 9.8490]
-      },
-      "properties": {
-        "name": "Bohol",
-        "country": "Philippines"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [125.6088, 7.0647]
-      },
-      "properties": {
-        "name": "Davao",
-        "country": "Philippines"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [98.3922, 7.8804]
-      },
-      "properties": {
-        "name": "Phuket",
-        "country": "Thailand"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [98.9853, 18.7883]
-      },
-      "properties": {
-        "name": "Chiang Mai",
-        "country": "Thailand"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [9.9937, 53.5511]
-      },
-      "properties": {
-        "name": "Hamburg",
-        "country": "Germany"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [8.6821, 50.1109]
-      },
-      "properties": {
-        "name": "Frankfurt",
-        "country": "Germany"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [11.5820, 48.1351]
-      },
-      "properties": {
-        "name": "Munich",
-        "country": "Germany"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [106.6602, 10.7626]
-      },
-      "properties": {
-        "name": "Ho Chi Minh",
-        "country": "Vietnam"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [103.7414, 1.4927]
-      },
-      "properties": {
-        "name": "Johor Bahru",
-        "country": "Malaysia"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [102.2501, 2.1896]
-      },
-      "properties": {
-        "name": "Malacca",
-        "country": "Malaysia"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-74.0060, 40.7128]
-      },
-      "properties": {
-        "name": "New York City",
-        "country": "USA"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [120.8030, 23.5090]
-      },
-      "properties": {
-        "name": "Alishan",
-        "country": "Taiwan"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [141.3545, 43.0618]
-      },
-      "properties": {
-        "name": "Hokkaido",
-        "country": "Japan"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [103.82, 1.35]
-      },
-      "properties": {
-        "name": "Singapore",
-        "country": "Singapore"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-74.4057, 40.0583]
-      },
-      "properties": {
-        "name": "New Jersey",
-        "country": "USA"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-75.1652, 39.9526]
-      },
-      "properties": {
-        "name": "Philadelphia",
-        "country": "USA"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-77.0369, 38.9072]
-      },
-      "properties": {
-        "name": "Washington",
-        "country": "USA"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-117.1611, 32.7157]
-      },
-      "properties": {
-        "name": "San Diego",
-        "country": "USA"
-      }
-    }
-  ]
-}
+[
+	{ "name": "Tokyo", "country": "Japan", "lat": 35.6895, "lng": 139.6917 },
+	{ "name": "Osaka", "country": "Japan", "lat": 34.6937, "lng": 135.5023 },
+	{ "name": "Bali", "country": "Indonesia", "lat": -8.6705, "lng": 115.2126 },
+	{
+		"name": "Kuala Lumpur",
+		"country": "Malaysia",
+		"lat": 3.139,
+		"lng": 101.6869
+	},
+	{ "name": "Penang", "country": "Malaysia", "lat": 5.2632, "lng": 100.4846 },
+	{
+		"name": "Manila",
+		"country": "Philippines",
+		"lat": 14.5995,
+		"lng": 120.9842
+	},
+	{ "name": "Seoul", "country": "South Korea", "lat": 37.5665, "lng": 126.978 },
+	{ "name": "Hanoi", "country": "Vietnam", "lat": 21.0278, "lng": 105.8342 },
+	{ "name": "Bangkok", "country": "Thailand", "lat": 13.7563, "lng": 100.5018 },
+	{ "name": "Berlin", "country": "Germany", "lat": 52.52, "lng": 13.405 },
+	{ "name": "Taipei", "country": "Taiwan", "lat": 25.033, "lng": 121.5654 },
+	{ "name": "Los Angeles", "country": "USA", "lat": 34.0522, "lng": -118.2437 },
+	{
+		"name": "Cagayan de Oro",
+		"country": "Philippines",
+		"lat": 8.4543,
+		"lng": 124.6319
+	},
+	{ "name": "Cebu", "country": "Philippines", "lat": 10.3157, "lng": 123.8854 },
+	{
+		"name": "Camiguin",
+		"country": "Philippines",
+		"lat": 9.1678,
+		"lng": 124.7144
+	},
+	{ "name": "Bohol", "country": "Philippines", "lat": 9.849, "lng": 124.2373 },
+	{ "name": "Davao", "country": "Philippines", "lat": 7.0647, "lng": 125.6088 },
+	{ "name": "Phuket", "country": "Thailand", "lat": 7.8804, "lng": 98.3922 },
+	{
+		"name": "Chiang Mai",
+		"country": "Thailand",
+		"lat": 18.7883,
+		"lng": 98.9853
+	},
+	{ "name": "Hamburg", "country": "Germany", "lat": 53.5511, "lng": 9.9937 },
+	{ "name": "Frankfurt", "country": "Germany", "lat": 50.1109, "lng": 8.6821 },
+	{ "name": "Munich", "country": "Germany", "lat": 48.1351, "lng": 11.582 },
+	{
+		"name": "Ho Chi Minh",
+		"country": "Vietnam",
+		"lat": 10.7626,
+		"lng": 106.6602
+	},
+	{
+		"name": "Johor Bahru",
+		"country": "Malaysia",
+		"lat": 1.4927,
+		"lng": 103.7414
+	},
+	{ "name": "Malacca", "country": "Malaysia", "lat": 2.1896, "lng": 102.2501 },
+	{ "name": "New York City", "country": "USA", "lat": 40.7128, "lng": -74.006 },
+	{ "name": "Alishan", "country": "Taiwan", "lat": 23.509, "lng": 120.803 },
+	{ "name": "Hokkaido", "country": "Japan", "lat": 43.0618, "lng": 141.3545 },
+	{ "name": "Singapore", "country": "Singapore", "lat": 1.35, "lng": 103.82 },
+	{ "name": "New Jersey", "country": "USA", "lat": 40.0583, "lng": -74.4057 },
+	{ "name": "Philadelphia", "country": "USA", "lat": 39.9526, "lng": -75.1652 },
+	{ "name": "Washington", "country": "USA", "lat": 38.9072, "lng": -77.0369 },
+	{ "name": "San Diego", "country": "USA", "lat": 32.7157, "lng": -117.1611 },
+	{ "name": "Pattaya", "country": "Thailand", "lat": 12.9236, "lng": 100.8824 },
+	{
+		"name": "Ninh Binh",
+		"country": "Vietnam",
+		"lat": 20.2506,
+		"lng": 105.9745
+	},
+	{ "name": "Jeju", "country": "South Korea", "lat": 33.4996, "lng": 126.5312 },
+	{
+		"name": "Amsterdam",
+		"country": "Netherlands",
+		"lat": 52.3676,
+		"lng": 4.9041
+	},
+	{ "name": "Cologne", "country": "Germany", "lat": 50.9375, "lng": 6.9603 },
+	{ "name": "Paris", "country": "France", "lat": 48.8566, "lng": 2.3522 }
+]
